@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "hexo-personal-blog",
+			"path": "../../../.."
+		}
+	],
+	"settings": {
+		"[markdown]": {
+			"editor.wordWrap": "on",
+			"editor.quickSuggestions": {
+				"comments": "on",
+				"strings": "on",
+				"other": "on"
+			},
+			"editor.suggestSelection": "first",
+			"editor.tabCompletion": "onlySnippets"
+		},
+		"git.ignoreLimitWarning": true
+	}
+}
